@@ -4,7 +4,7 @@
 
 ▶️ **[Play it on Roblox](https://www.roblox.com/games/130113914153305)**
 
-![Scene made with the game's own art](images/scene.png)
+![Gameplay: directional balls carving tunnels through the wall](images/gameplay.png)
 
 > The full source stays private because the game is live. This repository explains how it works and shows a few selected parts.
 
